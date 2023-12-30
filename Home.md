@@ -4,6 +4,7 @@
 
 Follow these instructions to the letter to assemble the Satyr 1 Headphones. Every step of this process will change the way the headphones sound and missing any of these steps will result in a headphone that does not sound like the intended product. This means it will likely will sound worse.  
 
+#### Where to Download
 **You can buy the files on
 [Etsy](https://www.etsy.com/listing/1514795781/satyr-1-3d-printable-headphone-files) or [Cults3D](https://cults3d.com/en/3d-model/gadget/satyr-1-headphones).**
 
